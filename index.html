@@ -10,43 +10,108 @@
 <body>
 <header class="masthead">
   <div class="wrap">
+    <div class="topbar"><span id="today"></span><span class="topbar-right">Demokratisch · Sachlich · Klar</span></div>
     <div class="brand"><span class="logo">✈</span> Sky<strong>Briefing</strong><span class="tld">.de</span></div>
     <p class="tagline">Luftfahrt-Nachrichten für Deutschland – kurz, klar, aktuell.</p>
-    <nav class="cats">
-      <a href="#airlines">Airlines</a><a href="#flughaefen">Flughäfen</a><a href="#industrie">Industrie</a><a href="#politik">Politik</a><a href="#arbeitswelt">Arbeitswelt</a><a href="#nachhaltigkeit">Nachhaltigkeit</a><a href="#sicherheit">Sicherheit</a>
+    <nav class="cats" aria-label="Kategorien">
+      <a href="#news" data-filter="alle">Start</a>
+      <a href="#news" data-filter="Airlines">Airlines</a>
+      <a href="#news" data-filter="Flughäfen">Flughäfen</a>
+      <a href="#news" data-filter="Industrie">Industrie</a>
+      <a href="#news" data-filter="Politik">Politik</a>
+      <a href="#arbeitswelt">Arbeitswelt</a>
+      <a href="#news" data-filter="Nachhaltigkeit">Nachhaltigkeit</a>
+      <a href="#news" data-filter="Sicherheit">Sicherheit</a>
     </nav>
   </div>
 </header>
-<div class="ticker"><div class="wrap"><span class="ticker-label">Eilmeldung</span> SkyBriefing startet in Kürze – die ersten Nachrichten folgen.</div></div>
+<div class="ticker"><div class="wrap"><span class="ticker-label">Eilmeldung</span><span id="ticker-text">SkyBriefing startet in Kürze – die ersten Nachrichten folgen.</span></div></div>
+
 <main class="wrap">
   <section class="hero">
-    <article class="lead">
-      <span class="kicker">Start</span>
+    <article class="lead card-click" data-article="lead" tabindex="0" role="button" aria-label="Artikel öffnen">
+      <div class="lead-visual" aria-hidden="true"><span class="plane">✈</span></div>
+      <span class="kicker">Start · Beispiel</span>
       <h1>SkyBriefing geht an den Start</h1>
-      <p>Ab sofort bündeln wir die wichtigsten Nachrichten aus der weltweiten Luftfahrt, die Deutschland betreffen: von Airlines und Flughäfen über Industrie und Politik bis zur Arbeitswelt der Beschäftigten. Demokratisch, sachlich, in klarem Deutsch.</p>
+      <p class="lead-text">Ab sofort bündeln wir die wichtigsten Nachrichten aus der weltweiten Luftfahrt, die Deutschland betreffen: von Airlines und Flughäfen über Industrie und Politik bis zur Arbeitswelt der Beschäftigten. Demokratisch, sachlich, in klarem Deutsch.</p>
+      <p class="meta">Redaktion SkyBriefing · Lesezeit 2 Min.</p>
     </article>
     <aside class="briefing">
-      <h2>Morgen-Briefing</h2>
-      <p>Jeden Morgen die fünf wichtigsten Luftfahrt-Nachrichten in fünf Minuten.</p>
-      <form onsubmit="return false"><input type="email" placeholder="E-Mail-Adresse" aria-label="E-Mail-Adresse"><button>Anmelden</button></form>
-      <p class="small">Kostenlos. Abmeldung jederzeit möglich.</p>
+      <h2>☕ Morgen-Briefing</h2>
+      <p class="briefing-sub">Die fünf wichtigsten Themen des Tages – Beispielausgabe:</p>
+      <ol class="briefing-list" id="briefing-list"></ol>
+      <a class="briefing-cta" href="#newsletter">Briefing kostenlos abonnieren →</a>
     </aside>
   </section>
-  <section class="grid" id="news">
-    <article class="card" id="airlines"><span class="kicker">Airlines</span><h3>Nachrichten der Fluggesellschaften</h3><p>Strecken, Flotten und Tarife – was sich für Reisende in Deutschland ändert.</p></article>
-    <article class="card" id="flughaefen"><span class="kicker">Flughäfen</span><h3>Von Hamburg bis München</h3><p>Betrieb, Ausbau und Verkehrszahlen der deutschen Flughäfen.</p></article>
-    <article class="card" id="industrie"><span class="kicker">Industrie</span><h3>Airbus, Boeing &amp; Zulieferer</h3><p>Aufträge, Auslieferungen und Technik aus der Luftfahrtindustrie.</p></article>
-    <article class="card" id="politik"><span class="kicker">Politik</span><h3>Regulierung und Luftverkehrspolitik</h3><p>Entscheidungen aus Berlin und Brüssel, verständlich erklärt.</p></article>
-    <article class="card" id="arbeitswelt"><span class="kicker">Arbeitswelt</span><h3>Die Menschen hinter dem Flugbetrieb</h3><p>Tarifverhandlungen, Arbeitsbedingungen und Personalien.</p></article>
-    <article class="card" id="nachhaltigkeit"><span class="kicker">Nachhaltigkeit</span><h3>SAF, Effizienz und Klimaschutz</h3><p>Wie die Luftfahrt ihren CO₂-Ausstoß senken will.</p></article>
-    <article class="card" id="sicherheit"><span class="kicker">Sicherheit</span><h3>Sicherheit im Luftverkehr</h3><p>Zwischenfälle, Untersuchungen und neue Vorschriften.</p></article>
-    <article class="card insta"><span class="kicker">Instagram</span><h3>@skybriefing.de</h3><p>Die wichtigsten Nachrichten auch als Bild und Kurzvideo – folgen Sie uns auf Instagram.</p></article>
+
+  <div class="ad" aria-label="Werbung"><span class="ad-label">Anzeige</span><p>Hier könnte Ihre Werbung stehen<br><small>Banner 728 × 90 · media@skybriefing-de.com</small></p></div>
+
+  <section id="news" class="news-section">
+    <div class="section-head">
+      <h2>Aktuelle Nachrichten</h2>
+      <div class="filters" id="filters" role="tablist" aria-label="Kategorie-Filter"></div>
+    </div>
+    <p class="note">Hinweis: Die folgenden Beiträge sind Beispielinhalte (Platzhalter) und werden durch echte Nachrichten ersetzt.</p>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>Keine Beiträge in dieser Kategorie.</p>
+  </section>
+
+  <section id="arbeitswelt" class="work-section">
+    <div class="section-head"><h2>Arbeitswelt</h2><span class="section-sub">Die Menschen hinter dem Flugbetrieb</span></div>
+    <div class="grid" id="work-grid"></div>
+  </section>
+
+  <div class="ad ad-wide" aria-label="Werbung"><span class="ad-label">Anzeige</span><p>Werbefläche für Luftfahrt, Reise und Mobilität<br><small>Sponsoring &amp; Banner · media@skybriefing-de.com</small></p></div>
+
+  <section class="split">
+    <div class="newsletter" id="newsletter">
+      <h2>Das Morgen-Briefing per E-Mail</h2>
+      <p>Jeden Morgen um 7 Uhr die fünf wichtigsten Luftfahrt-Nachrichten in fünf Minuten. Kostenlos, Abmeldung jederzeit möglich.</p>
+      <form id="newsletter-form">
+        <input type="email" required placeholder="E-Mail-Adresse" aria-label="E-Mail-Adresse">
+        <button type="submit">Anmelden</button>
+      </form>
+      <p class="small" id="newsletter-msg">Kein Spam. Ihre Daten bleiben bei uns.</p>
+    </div>
+    <div class="insta">
+      <h2>📷 @skybriefing.de</h2>
+      <p>Die wichtigsten Nachrichten auch als Bild und Kurzvideo auf Instagram.</p>
+      <div class="insta-grid" aria-hidden="true">
+        <div class="insta-tile t1">✈</div><div class="insta-tile t2">🛫</div><div class="insta-tile t3">🌍</div>
+        <div class="insta-tile t4">🛬</div><div class="insta-tile t5">☁️</div><div class="insta-tile t6">🧳</div>
+      </div>
+      <a class="insta-cta" href="https://www.instagram.com/skybriefing.de" target="_blank" rel="noopener">Auf Instagram folgen →</a>
+    </div>
   </section>
 </main>
+
 <footer>
-  <div class="wrap">
-    <p>© 2026 SkyBriefing · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p>
+  <div class="wrap footer-inner">
+    <div>
+      <div class="brand brand-small"><span class="logo">✈</span> Sky<strong>Briefing</strong><span class="tld">.de</span></div>
+      <p class="small">Luftfahrt-Nachrichten für Deutschland.</p>
+    </div>
+    <nav class="footer-nav">
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+      <a href="#newsletter">Newsletter</a>
+      <a href="https://www.instagram.com/skybriefing.de" target="_blank" rel="noopener">Instagram</a>
+    </nav>
   </div>
+  <div class="wrap"><p class="small copyright">© 2026 SkyBriefing · Alle Beispielinhalte sind Platzhalter.</p></div>
 </footer>
+
+<div class="modal-backdrop" id="modal" hidden>
+  <article class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="modal-close" id="modal-close" aria-label="Schließen">×</button>
+    <div class="modal-visual" id="modal-visual" aria-hidden="true">✈</div>
+    <span class="kicker" id="modal-kicker"></span>
+    <h2 id="modal-title"></h2>
+    <p class="meta" id="modal-meta"></p>
+    <div id="modal-body"></div>
+  </article>
+</div>
+
+<script src="app.js"></script>
 </body>
 </html>
