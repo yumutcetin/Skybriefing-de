@@ -67,9 +67,13 @@
     <div class="newsletter" id="newsletter">
       <h2>Das Morgen-Briefing per E-Mail</h2>
       <p>Jeden Morgen um 7 Uhr die fünf wichtigsten Luftfahrt-Nachrichten in fünf Minuten. Kostenlos, Abmeldung jederzeit möglich.</p>
-      <form id="newsletter-form">
-        <input type="email" required placeholder="E-Mail-Adresse" aria-label="E-Mail-Adresse">
+      <form id="newsletter-form" novalidate>
+        <input type="email" id="newsletter-email" required placeholder="E-Mail-Adresse" aria-label="E-Mail-Adresse">
         <button type="submit">Anmelden</button>
+        <label class="consent">
+          <input type="checkbox" id="newsletter-consent" required>
+          <span>Ich möchte das Morgen-Briefing per E-Mail erhalten und bin mit der Verarbeitung meiner E-Mail-Adresse zum Versand einverstanden. Die Anmeldung erfolgt per Double-Opt-in; ich kann mich jederzeit abmelden. Es gilt die <a href="datenschutz.html">Datenschutzerklärung</a> (DSGVO/KVKK).</span>
+        </label>
       </form>
       <p class="small" id="newsletter-msg">Kein Spam. Ihre Daten bleiben bei uns.</p>
     </div>
@@ -98,7 +102,7 @@
       <a href="https://www.instagram.com/skybriefing.de" target="_blank" rel="noopener">Instagram</a>
     </nav>
   </div>
-  <div class="wrap"><p class="small copyright">© 2026 SkyBriefing · Alle Beispielinhalte sind Platzhalter.</p></div>
+  <div class="wrap"><p class="small copyright">© 2026 SkyBriefing · Alle Beispielinhalte sind Platzhalter. · Diese Website verwendet keine Tracking-Cookies.</p></div>
 </footer>
 
 <div class="modal-backdrop" id="modal" hidden>

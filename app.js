@@ -130,11 +130,24 @@ document.getElementById("modal-close").addEventListener("click", closeModal);
 modal.addEventListener("click", e => { if (e.target === modal) closeModal(); });
 document.addEventListener("keydown", e => { if (e.key === "Escape" && !modal.hidden) closeModal(); });
 
-// Newsletter (Platzhalter, noch kein Versand)
+// Newsletter (Platzhalter, noch kein Versand) – Einwilligung (DSGVO/KVKK) ist Pflicht
 document.getElementById("newsletter-form").addEventListener("submit", e => {
   e.preventDefault();
-  document.getElementById("newsletter-msg").textContent =
-    "Vielen Dank! Die Anmeldung wird mit dem offiziellen Start freigeschaltet.";
+  const msg = document.getElementById("newsletter-msg");
+  const email = document.getElementById("newsletter-email");
+  const consent = document.getElementById("newsletter-consent");
+  if (!email.value || !email.checkValidity()) {
+    msg.textContent = "Bitte geben Sie eine gültige E-Mail-Adresse ein.";
+    email.focus();
+    return;
+  }
+  if (!consent.checked) {
+    msg.textContent = "Bitte bestätigen Sie die Einwilligung zum Newsletter-Versand (Datenschutzerklärung).";
+    consent.focus();
+    return;
+  }
+  msg.textContent =
+    "Vielen Dank! Die Anmeldung wird mit dem offiziellen Start freigeschaltet (Double-Opt-in).";
   e.target.reset();
 });
 
