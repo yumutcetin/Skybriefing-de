@@ -1,52 +1,59 @@
-// SkyBriefing – Beispielinhalte (Platzhalter). Echte Nachrichten ersetzen diese Einträge.
+// SkyBriefing – echte Nachrichten, Stand 31. Dezember 2026. Quellen sind je Artikel angegeben.
 const ARTICLES = [
-  { id: "lead", cat: "Start", icon: "✈", grad: "g-navy",
-    title: "SkyBriefing geht an den Start",
-    teaser: "Weltweite Luftfahrt-Nachrichten mit Bezug zu Deutschland – demokratisch, sachlich, in klarem Deutsch.",
-    body: ["SkyBriefing bündelt die wichtigsten Nachrichten aus der weltweiten Luftfahrt, die Deutschland betreffen: Airlines, Flughäfen, Industrie, Politik, Arbeitswelt, Nachhaltigkeit und Sicherheit.",
-           "Unser Anspruch: kurze, verständliche Nachrichten statt langer Analysen. Jeden Morgen fassen wir die fünf wichtigsten Themen im Morgen-Briefing zusammen.",
-           "Dieser Beitrag ist ein Beispieltext und wird durch echte Redaktionsinhalte ersetzt."] },
-  { id: "a1", cat: "Airlines", icon: "🛫", grad: "g-sky",
-    title: "Beispiel: Neue Strecken ab deutschen Flughäfen",
-    teaser: "Hier berichten wir über neue Verbindungen, Flotten und Tarife der Fluggesellschaften.",
-    body: ["Beispieltext: In dieser Rubrik erscheinen Nachrichten zu Streckennetzen, Flugzeugflotten und Preisen – immer mit Blick darauf, was sich für Reisende in Deutschland ändert.",
-           "Quellen sind Pressemitteilungen der Airlines, Flughäfen und Behörden. Wir schreiben in eigenen Worten und nennen die Quelle."] },
-  { id: "a2", cat: "Flughäfen", icon: "🏢", grad: "g-teal",
-    title: "Beispiel: Verkehrszahlen der deutschen Flughäfen",
-    teaser: "Von Hamburg bis München: Betrieb, Ausbau und Passagierzahlen.",
-    body: ["Beispieltext: Monatlich veröffentlichen die Flughäfen ihre Verkehrszahlen. Wir ordnen sie kurz ein und vergleichen mit dem Vorjahr.",
-           "Auch Bauprojekte, Nachtflugregeln und Anbindung an Bahn und ÖPNV gehören in diese Rubrik."] },
-  { id: "a3", cat: "Industrie", icon: "🏭", grad: "g-slate",
-    title: "Beispiel: Airbus, Boeing und die Zulieferer",
-    teaser: "Aufträge, Auslieferungen und Technik aus der Luftfahrtindustrie.",
-    body: ["Beispieltext: Die Luftfahrtindustrie ist ein wichtiger Arbeitgeber in Deutschland. Wir berichten über Aufträge, Produktionszahlen und neue Flugzeugprogramme.",
-           "Dabei bleiben wir sachlich und verzichten auf Börsenkommentare."] },
-  { id: "a4", cat: "Politik", icon: "🏛️", grad: "g-red",
-    title: "Beispiel: Entscheidungen aus Berlin und Brüssel",
-    teaser: "Luftverkehrsteuer, Verbraucherschutz, Regulierung – verständlich erklärt.",
-    body: ["Beispieltext: Politische Entscheidungen wirken direkt auf Ticketpreise, Arbeitsplätze und Klimaschutz. Wir erklären, was beschlossen wurde und wen es betrifft.",
-           "Unsere Haltung ist demokratisch; wir berichten, statt zu kommentieren."] },
-  { id: "a5", cat: "Arbeitswelt", icon: "🧑‍✈️", grad: "g-amber",
-    title: "Beispiel: Tarifverhandlungen in der Luftfahrt",
-    teaser: "Piloten, Kabine, Bodenpersonal: Arbeitsbedingungen und Verhandlungen.",
-    body: ["Beispieltext: Hinter jedem Flug stehen Menschen. Wir berichten über Tarifverhandlungen, Arbeitszeiten und Personalien bei Airlines, Flughäfen und Dienstleistern.",
-           "Stimmen der Beschäftigten und ihrer Gewerkschaften gehören für uns selbstverständlich dazu."] },
-  { id: "a6", cat: "Arbeitswelt", icon: "🧳", grad: "g-green",
-    title: "Beispiel: Fachkräftemangel am Boden",
-    teaser: "Gepäckabfertigung, Sicherheit, Technik: Wo Personal fehlt.",
-    body: ["Beispieltext: An vielen Flughäfen fehlt Personal. Wir zeigen, welche Berufe gesucht sind und was Arbeitgeber und Politik dagegen tun."] },
-  { id: "a7", cat: "Nachhaltigkeit", icon: "🌱", grad: "g-green",
-    title: "Beispiel: SAF und effizientere Flugzeuge",
-    teaser: "Wie die Luftfahrt ihren CO₂-Ausstoß senken will.",
-    body: ["Beispieltext: Nachhaltiger Flugkraftstoff (SAF), neue Triebwerke und leichtere Flugzeuge: Wir verfolgen, was davon in Deutschland ankommt und was es bringt."] },
-  { id: "a8", cat: "Sicherheit", icon: "🛡️", grad: "g-navy",
-    title: "Beispiel: Sicherheit im Luftverkehr",
-    teaser: "Zwischenfälle, Untersuchungen und neue Vorschriften – nüchtern berichtet.",
-    body: ["Beispieltext: Bei Zwischenfällen berichten wir nur gesicherte Fakten und verweisen auf die zuständigen Untersuchungsstellen. Spekulationen überlassen wir anderen."] },
-  { id: "a9", cat: "Airlines", icon: "🎫", grad: "g-sky",
-    title: "Beispiel: Was sich bei Tickets und Gebühren ändert",
-    teaser: "Handgepäck, Sitzplatzwahl, Umbuchung: Regeln im Überblick.",
-    body: ["Beispieltext: Airlines ändern laufend ihre Tarifregeln. Wir fassen die Änderungen kurz zusammen, damit Reisende nicht überrascht werden."] },
+  { id: "lead", cat: "Arbeitswelt", icon: "🧑‍✈️", grad: "g-amber", date: "28. Dezember 2026", source: "Ufo / airliners.de", sourceUrl: "https://www.airliners.de/lufthansa-kabinenpersonal-lehnt-tarifeinigung-urabstimmung/92505",
+    title: "Lufthansa-Kabine lehnt Tarifpaket ab",
+    teaser: "Nur 33,78 Prozent der Ufo-Mitglieder stimmten für die Einigung. Damit ist das Paket für rund 20.000 Kabinenbeschäftigte vorerst vom Tisch.",
+    body: ["Die Kabinengewerkschaft Ufo hat am 28. Dezember 2026 das Ergebnis ihrer Urabstimmung bekannt gegeben: Nur 33,78 Prozent der Mitglieder stimmten für das mit Lufthansa ausgehandelte Tarifpaket, 66,2 Prozent dagegen. Die Anfang Dezember vorgestellte Einigung für rund 20.000 Beschäftigte in der Kabine kann damit nicht wie geplant in Kraft treten.",
+           "Das Paket sah eine bezahlte Arbeitsverdichtung auf Langstreckenflügen vor. Im Gegenzug hatte Lufthansa zugesichert, die Zahl der Kabinenbeschäftigten bis zum 31. März 2031 um netto mindestens 1.000 zu erhöhen und dieses Niveau bis 2035 tariflich abzusichern. Der parallel verhandelte Vergütungstarifvertrag sah eine Nullrunde für 2027 und ab dem 1. März 2028 eine Erhöhung der Grundvergütung um 2,5 Prozent vor.",
+           "Ufo will das Ergebnis nun in den eigenen Gremien auswerten und über die nächsten Tarifforderungen beraten. Ob Lufthansa zu neuen Verhandlungen bereit ist, ist offen. Die separat vereinbarte Wechseloption für rund 700 Kabinenbeschäftigte der Lufthansa CityLine bleibt nach Angaben der Gewerkschaft bestehen. Für Reisende sind derzeit keine Streiks angekündigt."] },
+  { id: "a1", cat: "Flughäfen", icon: "🏢", grad: "g-teal", date: "30. Dezember 2026", source: "ADV / airliners.de", sourceUrl: "https://www.airliners.de/flughafenverband-warnt-passagierminus-streichungen/92528",
+    title: "Deutsche Flughäfen zählen 844.000 Passagiere weniger",
+    teaser: "In den ersten sechs Wochen des Winterflugplans lag das Aufkommen vier Prozent unter dem Vorjahr. Der Verband ADV warnt vor weiteren Streckenstreichungen.",
+    body: ["An den deutschen Flughäfen sind in den ersten sechs Wochen des Winterflugplans rund 844.000 Passagiere weniger gezählt worden als im Vorjahreszeitraum, ein Minus von vier Prozent. Das teilte der Flughafenverband ADV am 30. Dezember 2026 mit. Seit dem Wechsel in den Winterflugplan lag das Aufkommen demnach jede Woche unter dem Vorjahr.",
+           "Der Verband führt die Entwicklung auf hohe Kerosinpreise und hohe staatliche Standortkosten in Deutschland zurück und warnt vor weiteren Kapazitätsverlagerungen ins Ausland. Er fordert Entlastungen, unter anderem bei der Luftverkehrsteuer.",
+           "Von Januar bis November zählten die deutschen Flughäfen 200,8 Millionen Passagiere, 0,6 Prozent weniger als im Vorjahreszeitraum. Allein im November sank die Zahl um 3,8 Prozent."] },
+  { id: "a2", cat: "Flughäfen", icon: "🧳", grad: "g-sky", date: "28. Dezember 2026", source: "Flughafen Düsseldorf / airliners.de", sourceUrl: "https://www.airliners.de/stoerung-gepaeckanlage-flughafen-duesseldorf-weihnachten/92484",
+    title: "Gepäckstörung in Düsseldorf: Tausende Koffer verspätet",
+    teaser: "Am zweiten Weihnachtstag war die Gepäckanlage gestört. Rund 8.500 Gepäckstücke waren betroffen und wurden nachträglich an die Urlaubsziele geschickt.",
+    body: ["Am Flughafen Düsseldorf hat eine technische Störung an der Gepäckanlage am zweiten Weihnachtstag, dem 26. Dezember 2026, für lange Schlangen und verspätete Abflüge gesorgt. Betroffen war auch Technik der Bundespolizei. Gegen 11 Uhr meldete der Flughafen, der Fehler sei behoben.",
+           "Alle geplanten Verbindungen fanden nach Angaben des Flughafens statt, am Morgen verspäteten sich jedoch Abflüge. Rund 8.500 Gepäckstücke waren betroffen; viele Reisende mussten ohne ihre Koffer abfliegen. Das Gepäck wurde in Absprache mit den Airlines nachträglich an die Urlaubsziele geschickt, die letzten rund 3.000 Koffer sollten sich am 28. Dezember auf den Weg machen.",
+           "Was die Störung auslöste, blieb zunächst offen. Der Flughafen will den Vorfall mit der Bundespolizei und weiteren Partnern aufarbeiten. Erst wenige Tage zuvor hatte ein Netzwerkausfall den Betrieb in Düsseldorf rund eine Stunde lang unterbrochen."] },
+  { id: "a3", cat: "Sicherheit", icon: "🛡️", grad: "g-navy", date: "30. Dezember 2026", source: "Flughafen München / Polizei / airliners.de", sourceUrl: "https://www.airliners.de/flughafen-muenchen-sperrt-nordbahn-verdaechtiges-paket/92515",
+    title: "Verdächtiges Paket: Nordbahn in München drei Stunden gesperrt",
+    teaser: "Ein Paket mit Kabeln im Frachtzentrum löste einen Polizeieinsatz aus. Es handelte sich wohl um ein Temperaturmessgerät. Verspätungen gab es nicht.",
+    body: ["Ein verdächtiges Paket in einem Frachtzentrum hat am Dienstag, dem 29. Dezember 2026, am Flughafen München zur Sperrung der Nordbahn geführt. Von 15:45 bis 18:45 Uhr gab es dort keine Starts und Landungen, wie ein Flughafensprecher mitteilte.",
+           "Das Paket war bei einer Routinekontrolle aufgefallen, weil sich darin Kabel befanden. Die Polizei gab nach einem mehrstündigen Einsatz Entwarnung: Es handelte sich demnach um ein Gerät mit Kabeln, das möglicherweise zur Temperaturmessung dient.",
+           "Der Flugverkehr lief während der Sperrung vollständig über die Südbahn. Verspätungen oder Ausfälle gab es nach Angaben des Flughafens nicht, auch weil zwischen den Jahren etwas weniger Flüge unterwegs sind."] },
+  { id: "a4", cat: "Airlines", icon: "🛫", grad: "g-red", date: "28. Dezember 2026", source: "Lufthansa Group / airliners.de", sourceUrl: "https://www.airliners.de/lufthansa-group-ueberflug-luftraum-havanna-us-angriff-kuba-vorsorglich/92497",
+    title: "Lufthansa Group meidet Luftraum über Havanna",
+    teaser: "Nach dem US-Angriff auf Kuba setzten die Airlines der Gruppe Überflüge über Havanna vorsorglich für mindestens 24 Stunden aus. Direkte Kuba-Flüge gibt es nicht.",
+    body: ["Die Airlines der Lufthansa Group haben nach dem US-Angriff auf Kuba den Überflug über den Luftraum von Havanna vorsorglich für mindestens 24 Stunden ausgesetzt. Das teilte der Konzern am 28. Dezember 2026 mit. Damit folge man einer von den US-Behörden erlassenen Überflugsbeschränkung für dieses Gebiet.",
+           "Im aktuellen Flugplan fliege keine Fluggesellschaft der Lufthansa Group Kuba direkt an, so eine Sprecherin. Flüge in die Karibikregion seien bislang nicht gestrichen worden. Die Sicherheit der Fluggäste und Crews habe oberste Priorität.",
+           "Der Konzern kündigte an, die weitere Entwicklung und ihre Auswirkungen auf das Flugprogramm laufend zu bewerten. Reisende in die Karibik sollten den Status ihres Fluges vor Abflug bei ihrer Airline prüfen."] },
+  { id: "a5", cat: "Airlines", icon: "🎫", grad: "g-sky", date: "28. Dezember 2026", source: "Eurowings / airliners.de", sourceUrl: "https://www.airliners.de/eurowings-rechnet-2027-steigenden-ticketpreisen/92453",
+    title: "Eurowings stellt Kunden auf höhere Ticketpreise 2027 ein",
+    teaser: "CEO Max Kownatzki hält zweistellige Preiserhöhungen für rechnerisch naheliegend. Grund sind die gestiegenen Kerosinkosten.",
+    body: ["Eurowings stellt ihre Kunden auf höhere Ticketpreise im Jahr 2027 ein. Bei dem Anstieg der Energiekosten seien prozentual zweistellige Erhöhungen rechnerisch naheliegend, sagte Eurowings-CEO Max Kownatzki im Interview mit airliners.de. Die Airline dürfe die Nachfrage aber nicht überfordern.",
+           "Den Anstieg der Kerosinkosten könne Eurowings derzeit nicht vollständig an die Kunden weitergeben, so Kownatzki. Zu Beginn der Kerosinkrise sei die Airline beim Kerosin zu 85 Prozent abgesichert gewesen.",
+           "Auch Lufthansa-Group-Chef Carsten Spohr hatte Anfang November erklärt, die Ticketpreise würden 2027 zweistellig steigen. Für 2027 erwartet der Branchenverband IATA eine weltweite Kerosinrechnung der Airlines, die 18 Prozent über dem Wert dieses Jahres liegt."] },
+  { id: "a6", cat: "Industrie", icon: "🏭", grad: "g-slate", date: "28. Dezember 2026", source: "Air Data News / airliners.de", sourceUrl: "https://www.airliners.de/airbus-fehlen-inoffizieller-zaehlung-73-auslieferungen-jahresziel/92493",
+    title: "Airbus: Noch 73 Auslieferungen bis zum Jahresziel",
+    teaser: "Bis zum 25. Dezember lieferte Airbus nach inoffizieller Zählung rund 797 Verkehrsflugzeuge aus. Für das Ziel von rund 870 fehlten noch 73 Übergaben.",
+    body: ["Airbus hat bis zum 25. Dezember 2026 rund 797 Verkehrsflugzeuge ausgeliefert und damit mehr als im gesamten Vorjahr. Das ergibt eine inoffizielle Zählung des Portals Air Data News auf Basis von Daten des Dienstes Planespotters. Die Zahl kann von den offiziellen Airbus-Angaben abweichen.",
+           "Für das Jahresziel von rund 870 Maschinen fehlten demnach noch 73 Übergaben in sechs Tagen. Allein im Dezember kam der Hersteller bis dahin auf 88 Auslieferungen, darunter 63 Maschinen der A320-Neo-Familie und zehn A350.",
+           "Die offiziellen Jahreszahlen veröffentlicht Airbus üblicherweise Anfang Januar. Engpässe bei Triebwerken und Zulieferteilen hatten die Produktion im Jahr 2026 gebremst."] },
+  { id: "a7", cat: "Nachhaltigkeit", icon: "🌱", grad: "g-green", date: "9. Dezember 2026", source: "EU-Kommission / Bundesverkehrsministerium", sourceUrl: "https://www.aerointernational.de/aviation-nachrichten/esaf-foerderung-drei-laender-buendeln-milliarden-fuer-synthetisches-kerosin.html",
+    title: "2,1 Milliarden Euro für synthetisches Kerosin genehmigt",
+    teaser: "Die EU-Kommission hat die Förderung von Deutschland, Österreich und Luxemburg für eSAF freigegeben. Deutschland trägt bis zu zwei Milliarden Euro bei.",
+    body: ["Die Europäische Kommission hat am 3. Dezember 2026 die Beihilfen Deutschlands, Österreichs und Luxemburgs für synthetisches Flugzeugbenzin genehmigt. Das Programm hat einen Umfang von rund 2,1 Milliarden Euro; Deutschland steuert bis zu zwei Milliarden Euro bei, Österreich und Luxemburg je bis zu 60 Millionen Euro.",
+           "Gefördert wird sogenanntes eSAF: synthetisches Kerosin, das mit erneuerbarem Strom im Power-to-Liquid-Verfahren hergestellt wird. Es soll mindestens 70 Prozent der Treibhausgasemissionen gegenüber fossilem Kerosin einsparen und kann bis zu 50 Prozent konventionellem Kerosin beigemischt werden.",
+           "Die EU-Verordnung ReFuelEU Aviation schreibt ab 2030 Mindestanteile synthetischer Kraftstoffe im Tankmix vor. Das Auswahlverfahren für die Förderung soll 2027 abgeschlossen sein; wann die ersten Mengen an deutschen Flughäfen getankt werden, ist noch offen."] },
+  { id: "a8", cat: "Politik", icon: "🏛️", grad: "g-red", date: "30. Dezember 2026", source: "airliners.de", sourceUrl: "https://www.airliners.de/ostrava-muenchen-warschau-pso-ausschreibung/92522",
+    title: "Region will Flüge Ostrava–München staatlich sichern",
+    teaser: "Die tschechische Region Mährisch-Schlesien will Verbindungen nach München und Warschau über eine gemeinwirtschaftliche Verpflichtung ausschreiben.",
+    body: ["Die tschechische Region Mährisch-Schlesien will Flüge von Ostrava nach München und Warschau über eine gemeinwirtschaftliche Verpflichtung (PSO) sichern. Anlass ist der Rückzug von Lot, die am 3. Januar 2027 letztmals zwischen Warschau und Ostrava fliegt.",
+           "Die Region würde den Betreibern Kosten aus ihrem Haushalt ausgleichen und will so den Zugang zu großen Drehkreuzen erhalten, in München zum Netz der Lufthansa Group. Zunächst müssen die Pläne der EU-Kommission gemeldet werden; danach soll das Vergabeverfahren beginnen. Betreiber und Frequenzen stehen noch nicht fest.",
+           "Lot bedient die Verbindung nach Ostrava seit 2020, zuletzt viermal pro Woche, und begründet das Aus mit geringer Nachfrage im Winter und hohen Kerosinpreisen. Auch in Deutschland werben Vertreter der Luftfahrt für staatlich geförderte Strecken."] },
 ];
 
 const CATS = ["alle", "Airlines", "Flughäfen", "Industrie", "Politik", "Arbeitswelt", "Nachhaltigkeit", "Sicherheit"];
@@ -59,10 +66,10 @@ let activeFilter = "alle";
 function cardHTML(a) {
   return `<article class="card card-click" data-article="${a.id}" tabindex="0" role="button" aria-label="Artikel öffnen: ${a.title}">
     <div class="card-visual ${a.grad}" aria-hidden="true"><span>${a.icon}</span></div>
-    <span class="kicker">${a.cat} · Beispiel</span>
+    <span class="kicker">${a.cat} · ${a.date}</span>
     <h3>${a.title}</h3>
     <p>${a.teaser}</p>
-    <p class="meta">Redaktion · Beispielinhalt</p>
+    <p class="meta">Redaktion SkyBriefing · Quelle: ${a.source}</p>
   </article>`;
 }
 
@@ -95,7 +102,7 @@ function bindCards(scope) {
 
 // Morgen-Briefing: erste fünf Themen
 document.getElementById("briefing-list").innerHTML =
-  ARTICLES.slice(1, 6).map(a => `<li><a href="#" data-article="${a.id}"><strong>${a.cat}:</strong> ${a.title.replace("Beispiel: ", "")}</a></li>`).join("");
+  ARTICLES.slice(1, 6).map(a => `<li><a href="#" data-article="${a.id}"><strong>${a.cat}:</strong> ${a.title}</a></li>`).join("");
 bindCards(document.getElementById("briefing-list"));
 bindCards(document.querySelector(".hero"));
 
@@ -117,9 +124,9 @@ function openArticle(id) {
   if (!a) return;
   document.getElementById("modal-visual").textContent = a.icon;
   document.getElementById("modal-visual").className = "modal-visual " + a.grad;
-  document.getElementById("modal-kicker").textContent = a.cat + " · Beispiel";
+  document.getElementById("modal-kicker").textContent = a.cat + " · " + a.date;
   document.getElementById("modal-title").textContent = a.title;
-  document.getElementById("modal-meta").textContent = "Redaktion SkyBriefing · Beispielinhalt (Platzhalter)";
+  document.getElementById("modal-meta").innerHTML = `Redaktion SkyBriefing · ${a.date} · Quelle: <a href="${a.sourceUrl}" target="_blank" rel="noopener">${a.source}</a>`;
   document.getElementById("modal-body").innerHTML = a.body.map(p => `<p>${p}</p>`).join("");
   modal.hidden = false;
   document.body.style.overflow = "hidden";
